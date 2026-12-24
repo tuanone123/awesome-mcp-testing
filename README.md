@@ -50,6 +50,7 @@ Beyond protocol correctness: does an LLM + your server actually get the task don
 - [MCP-Bench](https://github.com/Accenture/mcp-bench) — Benchmark for tool-using LLM agents on complex real-world tasks mediated through MCP servers. (Python)
 - [MCPBench](https://github.com/modelscope/MCPBench) — Evaluation benchmark for MCP servers across Web Search, Database Query and GAIA; supports local and remote servers. (Python)
 - [mcp-eval](https://github.com/lastmile-ai/mcp-eval) — Lightweight eval framework for MCP servers (built on mcp-agent): structural checks plus LLM judges, with OpenTelemetry-backed metrics. (Python)
+- [get-mcp-found](https://github.com/ChrisWu132/get-mcp-found) — CLI, agent skill and GitHub Action that runs real Claude Code and Codex jobs to see whether agents find and pick your server, and checks its tools against the Claude and ChatGPT directory rules. (JavaScript)
 
 ## Integration & Unit Testing Libraries
 

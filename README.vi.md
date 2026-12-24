@@ -50,6 +50,7 @@ Ngoài chuyện đúng giao thức: LLM + server của bạn có thật sự ho�
 - [MCP-Bench](https://github.com/Accenture/mcp-bench) — Benchmark cho các agent LLM biết dùng tool trên những tác vụ thực tế phức tạp thông qua server MCP. (Python)
 - [MCPBench](https://github.com/modelscope/MCPBench) — Benchmark đánh giá server MCP qua Web Search, Database Query và GAIA; hỗ trợ server local lẫn từ xa. (Python)
 - [mcp-eval](https://github.com/lastmile-ai/mcp-eval) — Khung eval gọn nhẹ cho server MCP (dựng trên mcp-agent): kiểm cấu trúc kết hợp "LLM làm giám khảo", có metric qua OpenTelemetry. (Python)
+- [get-mcp-found](https://github.com/ChrisWu132/get-mcp-found) — CLI, agent skill và GitHub Action chạy tác vụ thật bằng Claude Code và Codex để xem agent có tìm thấy và chọn server của bạn không, đồng thời kiểm tra tool theo quy định của thư mục Claude và ChatGPT. (JavaScript)
 
 ## Thư viện test tích hợp & đơn vị
 
